@@ -1,8 +1,23 @@
-# screen-shot-skills
+# shot-skills
 
 截图类技能归档：**全屏截图** 与 **窗口级像素校验** 两把刀，互不覆盖。
 
-零第三方依赖（`ps-screen-shot` 走 Windows 系统 API，`gui-shotcheck` 只依赖 Pillow），不抢焦点，不装包。
+不抢焦点、不装外部工具。`ps-screen-shot` 零依赖（纯 Windows 系统 API）；`gui-shotcheck` 只依赖 Pillow。
+
+## 安装
+
+```bash
+git clone https://github.com/hublj/shot-skills.git
+pip install Pillow          # 只有 gui-shotcheck 需要
+```
+
+下文所有 `<REPO>` 都指 clone 下来的仓库根目录。例如 Windows 下：
+
+```text
+<REPO> = C:\Users\你\shot-skills
+```
+
+想当 skill 用：把 `ps-screen-shot/` 和 `gui-shotcheck/` 两个目录整个拷进你的 skills 目录即可，两个都是自包含的。
 
 ## 两个技能怎么选
 
